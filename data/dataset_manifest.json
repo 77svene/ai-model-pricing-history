@@ -1,9 +1,9 @@
 {
   "dataset_id": "ai_model_pricing_capability_history",
-  "version_seq": 4,
-  "created_at_utc": "2026-12-30T18:28:20.218759Z",
+  "version_seq": 6,
+  "created_at_utc": "2026-12-30T23:02:31.027970Z",
   "source_url": "https://openrouter.ai/api/v1/models",
-  "source_fingerprint": "baec913e9117d7715197a19833b718afddf92f03066abe06efd016786749f2ec",
+  "source_fingerprint": "73135ec9a0dd7d351e6b33303318b5b9531f5e153ee4cd84dd896c664c89e9fc",
   "licenses": {
     "openrouter_models_catalog": "Public API metadata",
     "derived_analysis": "MIT / CC-BY-4.0"
@@ -25,24 +25,24 @@
     "median_proprietary_blended_usd_per_1m": 2.25,
     "theoretical_estimate_not_realized_savings": true,
     "realized_operational_savings_usd": 0.0,
-    "delta_events_recorded": 0,
+    "delta_events_recorded": 1,
     "max_context_length": 4194304
   },
   "artifacts": {
     "duckdb": {
       "path": "/home/ll-33/sentinel-qc-unified/deliverables/autarch/ai_model_pricing_capability_history/ai_model_pricing_capital.duckdb",
-      "sha256": "a2c6dd612973e907fbebcd62da84cf89575955faddb4c9d871ad47028a0e812e",
-      "bytes": 798720
+      "sha256": "1015ee3763665d69b36f3a8b3a677eff8384e62077553027e8c0c09e910cd887",
+      "bytes": 1060864
     },
     "models_pricing_latest_parquet": {
       "path": "/home/ll-33/sentinel-qc-unified/deliverables/autarch/ai_model_pricing_capability_history/models_pricing_latest.parquet",
-      "sha256": "aea7334a8d24167d9e02e390c221388f2cae52efc4f998887691ce09d7c930a3",
-      "bytes": 24591
+      "sha256": "f6e0a0bf84f73670231ef866405eceb214456b3b63fb9d460fe1eecff7652b47",
+      "bytes": 24845
     },
     "models_price_deltas_parquet": {
       "path": "/home/ll-33/sentinel-qc-unified/deliverables/autarch/ai_model_pricing_capability_history/models_price_deltas.parquet",
-      "sha256": "dfd14ebf20db343aff99de099946423910b7a33919d4071c9eebd41da048a7db",
-      "bytes": 105
+      "sha256": "0149ab47d8120b2bc2a9b9e9cda7e09ce3602f86d36fa7e573ab32686680b8cc",
+      "bytes": 1503
     },
     "cloud_vs_local_breakeven_parquet": {
       "path": "/home/ll-33/sentinel-qc-unified/deliverables/autarch/ai_model_pricing_capability_history/cloud_vs_local_breakeven.parquet",
@@ -51,7 +51,7 @@
     },
     "summary_md": {
       "path": "/home/ll-33/sentinel-qc-unified/deliverables/autarch/ai_model_pricing_capability_history/AI_MODEL_PRICING_AND_LOCAL_GPU_BREAKEVEN.md",
-      "sha256": "1d26aac18d0c46cd1a7299e08ea379ae590329de184322bd0851fdd946282ee8",
+      "sha256": "d46cdc3af8b61eddae96172347c76cd290cdeeb635257d066d86f750d271e760",
       "bytes": 3649
     }
   }
