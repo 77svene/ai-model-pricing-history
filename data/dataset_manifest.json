@@ -1,0 +1,50 @@
+{
+  "dataset_id": "ai_model_pricing_capability_history",
+  "version_seq": 1,
+  "created_at_utc": "2026-12-30T16:16:38.855762Z",
+  "source_url": "https://openrouter.ai/api/v1/models",
+  "source_fingerprint": "a576a62b45c914e06ab218e4451c4109b5ab7d03888c6e302d10696ca28ebf28",
+  "licenses": {
+    "openrouter_models_catalog": "Public API metadata",
+    "derived_analysis": "MIT / CC-BY-4.0"
+  },
+  "quality_metrics": {
+    "models_total": 491,
+    "distinct_providers": 67,
+    "free_tier_models": 18,
+    "open_weight_models": 200,
+    "paid_models_with_numeric_pricing": 464,
+    "median_open_weight_blended_usd_per_1m": 0.3425,
+    "median_proprietary_blended_usd_per_1m": 2.25,
+    "models_exceeding_local_rtx5070_electricity": 434,
+    "delta_events_recorded": 491,
+    "max_context_length": 4194304
+  },
+  "artifacts": {
+    "duckdb": {
+      "path": "/home/ll-33/sentinel-qc-unified/deliverables/autarch/ai_model_pricing_capability_history/ai_model_pricing_capital.duckdb",
+      "sha256": "fe1ecb2963882bc4838a987fd260c8aa195d33dc7fd7b04201c2a208325243c8",
+      "bytes": 1060864
+    },
+    "models_pricing_latest_parquet": {
+      "path": "/home/ll-33/sentinel-qc-unified/deliverables/autarch/ai_model_pricing_capability_history/models_pricing_latest.parquet",
+      "sha256": "7248403fa235b365d549384aabb32fc75eba05b5bfcce86c85e03110ec980a5b",
+      "bytes": 24451
+    },
+    "models_price_deltas_parquet": {
+      "path": "/home/ll-33/sentinel-qc-unified/deliverables/autarch/ai_model_pricing_capability_history/models_price_deltas.parquet",
+      "sha256": "74f0ec20170479a8b1518f8351e74155561f813fdb58a0e1110dff97b33ae8b7",
+      "bytes": 9067
+    },
+    "cloud_vs_local_breakeven_parquet": {
+      "path": "/home/ll-33/sentinel-qc-unified/deliverables/autarch/ai_model_pricing_capability_history/cloud_vs_local_breakeven.parquet",
+      "sha256": "a70ebc8c37299a4bfa244cc16920b6a87a8ab636d97a4d9a3499b099c735d07a",
+      "bytes": 21733
+    },
+    "summary_md": {
+      "path": "/home/ll-33/sentinel-qc-unified/deliverables/autarch/ai_model_pricing_capability_history/AI_MODEL_PRICING_AND_LOCAL_GPU_BREAKEVEN.md",
+      "sha256": "3781692544bd23159a8729e7d745426249150ca60b22f7fc2e8c376a9ab1fcf5",
+      "bytes": 2112
+    }
+  }
+}
