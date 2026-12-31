@@ -1,13 +1,13 @@
 # Live AI Model Pricing, Context-Window & Capability-Matched Local GPU TCO Index
 
-> Generated `2026-12-31T11:03:10.001297Z` from `https://openrouter.ai/api/v1/models` (`491` production models across `67` providers).
+> Generated `2026-12-31T14:03:27.428171Z` from `https://openrouter.ai/api/v1/models` (`488` production models across `66` providers).
 > **Methodology & Honesty Disclosure:** Local RTX 5070 (12 GB VRAM) total operating cost (TCO) is compared **ONLY against comparable <=14B open-weight models** that fit in 12 GB VRAM—never against 70B+ or frontier proprietary cloud models. TCO (`~$0.2246 USD / 1M` blended 3:1 tokens) accounts for separate input prefill (~1,800 tok/s) vs output decode (~96 tok/s, concurrency=1), 36-month hardware depreciation (`$999` GPU+host allocation at 15% duty cycle), and marginal Hydro-Quebec electricity (`$0.0090 / 1M`). **All comparisons are theoretical planning estimates—NOT realized operational savings (`realized_operational_savings_usd = $0.00`).**
 
 ## Key Cross-Market Indicators
-- **Total Models Normalized:** `491` (`200` open-weight, `18` free-tier)
-- **Comparable 12 GB VRAM Open-Weight Paid Models:** `32` (median cloud blended 3:1 price: `$0.11 / 1M`)
+- **Total Models Normalized:** `488` (`199` open-weight, `18` free-tier)
+- **Comparable 12 GB VRAM Open-Weight Paid Models:** `31` (median cloud blended 3:1 price: `$0.11 / 1M`)
 - **Estimated Local RTX 5070 Full TCO (15% duty, single-stream):** `$0.2246 / 1M` (`$0.009` electricity + `$0.2156` hardware amortization)
-- **Theoretical TCO Verdict on Comparable <=14B Tier:** Local TCO beats `7` cloud endpoints; cloud APIs remain cheaper at 15% duty cycle on `25` endpoints (and offer elastic batch concurrency).
+- **Theoretical TCO Verdict on Comparable <=14B Tier:** Local TCO beats `7` cloud endpoints; cloud APIs remain cheaper at 15% duty cycle on `24` endpoints (and offer elastic batch concurrency).
 
 ## Lowest-Cost >=1M Context Window Models (Blended 3:1 USD / 1M Tokens)
 | Model | Provider | Tier | Context | Input $/1M | Output $/1M | Blended $/1M |
