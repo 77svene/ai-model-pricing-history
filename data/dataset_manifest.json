@@ -1,9 +1,9 @@
 {
   "dataset_id": "ai_model_pricing_capability_history",
-  "version_seq": 6,
-  "created_at_utc": "2026-12-30T23:02:31.027970Z",
+  "version_seq": 7,
+  "created_at_utc": "2026-12-31T00:02:20.654077Z",
   "source_url": "https://openrouter.ai/api/v1/models",
-  "source_fingerprint": "73135ec9a0dd7d351e6b33303318b5b9531f5e153ee4cd84dd896c664c89e9fc",
+  "source_fingerprint": "18e40e15b7ee12100e6fb703f9f96592ce8fb829499daddc804e3590454fd133",
   "licenses": {
     "openrouter_models_catalog": "Public API metadata",
     "derived_analysis": "MIT / CC-BY-4.0"
@@ -31,18 +31,18 @@
   "artifacts": {
     "duckdb": {
       "path": "/home/ll-33/sentinel-qc-unified/deliverables/autarch/ai_model_pricing_capability_history/ai_model_pricing_capital.duckdb",
-      "sha256": "1015ee3763665d69b36f3a8b3a677eff8384e62077553027e8c0c09e910cd887",
+      "sha256": "d3a7889d91da2c72c4e9a4932480a1274c9e5331908895a1905b255ed89e6661",
       "bytes": 1060864
     },
     "models_pricing_latest_parquet": {
       "path": "/home/ll-33/sentinel-qc-unified/deliverables/autarch/ai_model_pricing_capability_history/models_pricing_latest.parquet",
-      "sha256": "f6e0a0bf84f73670231ef866405eceb214456b3b63fb9d460fe1eecff7652b47",
-      "bytes": 24845
+      "sha256": "0fc8aa50b8cc962574e22768164547d3b190aa1baf0a81b7d5c4d0ba22277933",
+      "bytes": 24849
     },
     "models_price_deltas_parquet": {
       "path": "/home/ll-33/sentinel-qc-unified/deliverables/autarch/ai_model_pricing_capability_history/models_price_deltas.parquet",
-      "sha256": "0149ab47d8120b2bc2a9b9e9cda7e09ce3602f86d36fa7e573ab32686680b8cc",
-      "bytes": 1503
+      "sha256": "d19386e1bfae2b1af6d3a05779995546ccc64662cda95928a64bef9e55a69916",
+      "bytes": 1507
     },
     "cloud_vs_local_breakeven_parquet": {
       "path": "/home/ll-33/sentinel-qc-unified/deliverables/autarch/ai_model_pricing_capability_history/cloud_vs_local_breakeven.parquet",
@@ -51,7 +51,7 @@
     },
     "summary_md": {
       "path": "/home/ll-33/sentinel-qc-unified/deliverables/autarch/ai_model_pricing_capability_history/AI_MODEL_PRICING_AND_LOCAL_GPU_BREAKEVEN.md",
-      "sha256": "d46cdc3af8b61eddae96172347c76cd290cdeeb635257d066d86f750d271e760",
+      "sha256": "c42c876d073843bfcbfff2a1e46802f0f72d49a4be71736747c948de1baa0576",
       "bytes": 3649
     }
   }
