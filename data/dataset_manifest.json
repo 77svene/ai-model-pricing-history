@@ -1,10 +1,10 @@
 {
   "manifest_schema": "portable-v2",
   "dataset_id": "ai_model_pricing_capability_history",
-  "version_seq": 12,
-  "created_at_utc": "2026-12-31T04:12:16.402293Z",
+  "version_seq": 14,
+  "created_at_utc": "2026-12-31T06:03:12.095756Z",
   "source_url": "https://openrouter.ai/api/v1/models",
-  "source_fingerprint": "c9360ad30f25452c84d62312072bfa89129ca17c3599664bf6a4e11a4f9eeed2",
+  "source_fingerprint": "57f641573c10bc48794e09080192a5a2c6f4070e32113d9059def722a0d0e5e8",
   "licenses": {
     "openrouter_models_catalog": "OpenRouter Public Models API metadata (https://openrouter.ai/api/v1/models)",
     "derived_dataset": "CC-BY-4.0",
@@ -34,13 +34,13 @@
   "artifacts": {
     "models_pricing_latest_parquet": {
       "path": "data/models_pricing_latest.parquet",
-      "sha256": "5f86cab79460307d485ab7ad02b9080a731b6fbcb8fd0dcbf21b40e398d7c700",
-      "bytes": 24804
+      "sha256": "6b5c66d7c7b7be6999b65d4f31dc6fe71e1b60d4abd3dbab632d864945ab5006",
+      "bytes": 24796
     },
     "models_price_deltas_parquet": {
       "path": "data/models_price_deltas.parquet",
-      "sha256": "cb2deea4a1bbb41a321daaa3eaee02ef0c7ae75e413a9b82da92bb116cc32f0e",
-      "bytes": 1632
+      "sha256": "3d7f1f57f3872c0c73fcc8d72f7a08dc199239ca7b16c599a8864b4892c5133c",
+      "bytes": 1582
     },
     "cloud_vs_local_breakeven_parquet": {
       "path": "data/cloud_vs_local_breakeven.parquet",
@@ -49,12 +49,12 @@
     },
     "models_pricing_latest_json": {
       "path": "data/models_pricing_latest.json",
-      "sha256": "9af7f5e51b2610f41174c32438e75f2da5a1d2917e09b088220142220efc29c2",
-      "bytes": 361538
+      "sha256": "a3d1dfdcf9b830d838e8b44e7d0ff2ebc492892bec5574042ead8369488f46d9",
+      "bytes": 361542
     },
     "summary_md": {
       "path": "AI_MODEL_PRICING_AND_LOCAL_GPU_BREAKEVEN.md",
-      "sha256": "c1513ace5a63f5bbf4cb91b0f08d920066c4ba4b8774bd82b9b480c198c31b1f",
+      "sha256": "45c0504219bb598f65ab8bc1dde5a97ca12b6b38e029e6ddc8e3443667f8c166",
       "bytes": 3649
     }
   }
