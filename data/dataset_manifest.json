@@ -1,12 +1,15 @@
 {
+  "manifest_schema": "portable-v2",
   "dataset_id": "ai_model_pricing_capability_history",
-  "version_seq": 7,
-  "created_at_utc": "2026-12-31T00:02:20.654077Z",
+  "version_seq": 9,
+  "created_at_utc": "2026-12-31T03:01:57.821339Z",
   "source_url": "https://openrouter.ai/api/v1/models",
-  "source_fingerprint": "18e40e15b7ee12100e6fb703f9f96592ce8fb829499daddc804e3590454fd133",
+  "source_fingerprint": "4c2a1b95edc6f73fffa9de01eb144d5c5f42f354a22f9b9f2d84b6b3bcc707a3",
   "licenses": {
-    "openrouter_models_catalog": "Public API metadata",
-    "derived_analysis": "MIT / CC-BY-4.0"
+    "openrouter_models_catalog": "OpenRouter Public Models API metadata (https://openrouter.ai/api/v1/models)",
+    "derived_dataset": "CC-BY-4.0",
+    "code_and_scripts": "MIT",
+    "license_file": "LICENSE"
   },
   "quality_metrics": {
     "models_total": 491,
@@ -21,37 +24,37 @@
     "local_rtx5070_full_tco_usd_per_1m_at_15pct_duty": 0.2246,
     "local_rtx5070_marginal_elec_usd_per_1m": 0.009,
     "median_comparable_12gb_cloud_blended_usd_per_1m": 0.11,
-    "median_open_weight_blended_usd_per_1m": 0.3425,
+    "median_open_weight_blended_usd_per_1m": 0.35,
     "median_proprietary_blended_usd_per_1m": 2.25,
     "theoretical_estimate_not_realized_savings": true,
     "realized_operational_savings_usd": 0.0,
-    "delta_events_recorded": 1,
+    "delta_events_recorded": 0,
     "max_context_length": 4194304
   },
   "artifacts": {
-    "duckdb": {
-      "path": "/home/ll-33/sentinel-qc-unified/deliverables/autarch/ai_model_pricing_capability_history/ai_model_pricing_capital.duckdb",
-      "sha256": "d3a7889d91da2c72c4e9a4932480a1274c9e5331908895a1905b255ed89e6661",
-      "bytes": 1060864
-    },
     "models_pricing_latest_parquet": {
-      "path": "/home/ll-33/sentinel-qc-unified/deliverables/autarch/ai_model_pricing_capability_history/models_pricing_latest.parquet",
-      "sha256": "0fc8aa50b8cc962574e22768164547d3b190aa1baf0a81b7d5c4d0ba22277933",
-      "bytes": 24849
+      "path": "data/models_pricing_latest.parquet",
+      "sha256": "51e60ce76c7c62ab734e281a459197554f1a801c6d3d379554875081e9604290",
+      "bytes": 24798
     },
     "models_price_deltas_parquet": {
-      "path": "/home/ll-33/sentinel-qc-unified/deliverables/autarch/ai_model_pricing_capability_history/models_price_deltas.parquet",
-      "sha256": "d19386e1bfae2b1af6d3a05779995546ccc64662cda95928a64bef9e55a69916",
-      "bytes": 1507
+      "path": "data/models_price_deltas.parquet",
+      "sha256": "dfd14ebf20db343aff99de099946423910b7a33919d4071c9eebd41da048a7db",
+      "bytes": 105
     },
     "cloud_vs_local_breakeven_parquet": {
-      "path": "/home/ll-33/sentinel-qc-unified/deliverables/autarch/ai_model_pricing_capability_history/cloud_vs_local_breakeven.parquet",
-      "sha256": "9ee6542655a36ac86d164e44e6b9e06e65d854bb300ab683e625145812ffbc38",
-      "bytes": 6303
+      "path": "data/cloud_vs_local_breakeven.parquet",
+      "sha256": "664eeded8e553e5e89fe0907a1e67e1352b0d0484dbb3de7c48853b6f10f4a36",
+      "bytes": 6296
+    },
+    "models_pricing_latest_json": {
+      "path": "data/models_pricing_latest.json",
+      "sha256": "e55e2b98a71be44c6863659e7a89d1272f1a9416d42d8009bbcd6c4e288395dd",
+      "bytes": 361529
     },
     "summary_md": {
-      "path": "/home/ll-33/sentinel-qc-unified/deliverables/autarch/ai_model_pricing_capability_history/AI_MODEL_PRICING_AND_LOCAL_GPU_BREAKEVEN.md",
-      "sha256": "c42c876d073843bfcbfff2a1e46802f0f72d49a4be71736747c948de1baa0576",
+      "path": "AI_MODEL_PRICING_AND_LOCAL_GPU_BREAKEVEN.md",
+      "sha256": "cb6445236debf039037c8010eb1d278337bf2bbbd8332c48299900ce37e78ad4",
       "bytes": 3649
     }
   }
