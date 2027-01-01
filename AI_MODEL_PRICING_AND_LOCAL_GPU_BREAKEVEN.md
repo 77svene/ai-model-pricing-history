@@ -1,10 +1,10 @@
 # Live AI Model Pricing, Context-Window & Capability-Matched Local GPU TCO Index
 
-> Generated `2027-01-01T15:02:47.282829Z` from `https://openrouter.ai/api/v1/models` (`489` production models across `66` providers).
+> Generated `2027-01-01T17:03:09.214463Z` from `https://openrouter.ai/api/v1/models` (`490` production models across `67` providers).
 > **Methodology & Honesty Disclosure:** Local RTX 5070 (12 GB VRAM) total operating cost (TCO) is compared **ONLY against comparable <=14B open-weight models** that fit in 12 GB VRAM—never against 70B+ or frontier proprietary cloud models. TCO (`~$0.2246 USD / 1M` blended 3:1 tokens) accounts for separate input prefill (~1,800 tok/s) vs output decode (~96 tok/s, concurrency=1), 36-month hardware depreciation (`$999` GPU+host allocation at 15% duty cycle), and marginal Hydro-Quebec electricity (`$0.0090 / 1M`). **All comparisons are theoretical planning estimates—NOT realized operational savings (`realized_operational_savings_usd = $0.00`).**
 
 ## Key Cross-Market Indicators
-- **Total Models Normalized:** `489` (`200` open-weight, `18` free-tier)
+- **Total Models Normalized:** `490` (`201` open-weight, `18` free-tier)
 - **Comparable 12 GB VRAM Open-Weight Paid Models:** `31` (median cloud blended 3:1 price: `$0.11 / 1M`)
 - **Estimated Local RTX 5070 Full TCO (15% duty, single-stream):** `$0.2246 / 1M` (`$0.009` electricity + `$0.2156` hardware amortization)
 - **Theoretical TCO Verdict on Comparable <=14B Tier:** Local TCO beats `7` cloud endpoints; cloud APIs remain cheaper at 15% duty cycle on `24` endpoints (and offer elastic batch concurrency).
