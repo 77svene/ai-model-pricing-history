@@ -1,10 +1,10 @@
 {
   "manifest_schema": "portable-v2",
   "dataset_id": "ai_model_pricing_capability_history",
-  "version_seq": 29,
-  "created_at_utc": "2027-01-01T05:01:58.189141Z",
+  "version_seq": 31,
+  "created_at_utc": "2027-01-01T08:02:56.202130Z",
   "source_url": "https://openrouter.ai/api/v1/models",
-  "source_fingerprint": "1642c07ec24ef70075f349a3da74a060c512e50e4a9a77131318c796f6391536",
+  "source_fingerprint": "0d5740958ddc0faa4a3ca8104f6aa5faf293c12dd3b674022a149c0ef5b57a3c",
   "licenses": {
     "openrouter_models_catalog": "OpenRouter Public Models API metadata (https://openrouter.ai/api/v1/models)",
     "derived_dataset": "CC-BY-4.0",
@@ -34,13 +34,13 @@
   "artifacts": {
     "models_pricing_latest_parquet": {
       "path": "data/models_pricing_latest.parquet",
-      "sha256": "8381bd6602bd3302fdf7587b8ed3085fb9540cca407e4b3e69f18c913222caea",
-      "bytes": 24663
+      "sha256": "3bdd8cc58aee2125c435447ab1f4c4ad97d81123c776b118b176ee9385ca7118",
+      "bytes": 24675
     },
     "models_price_deltas_parquet": {
       "path": "data/models_price_deltas.parquet",
-      "sha256": "0ea0150de0da49ec9c646b1cbf218a9f2297cadee3b1afc7cd9ba9a4ac738327",
-      "bytes": 1595
+      "sha256": "661833b5617a7aab433588327ed14b1a9e5d8111d5ebc2e9b80e32f8f6ec7e21",
+      "bytes": 1632
     },
     "cloud_vs_local_breakeven_parquet": {
       "path": "data/cloud_vs_local_breakeven.parquet",
@@ -49,13 +49,13 @@
     },
     "models_pricing_latest_json": {
       "path": "data/models_pricing_latest.json",
-      "sha256": "9b203e6ce25544945c66aea53b3a35e428203926442e4fa23a2a4d380ca3b70f",
-      "bytes": 360087
+      "sha256": "91bf7428a5abb10015ff1c8a28eed61f3ee5df75b2879ceb5736009f36beb131",
+      "bytes": 360095
     },
     "summary_md": {
       "path": "AI_MODEL_PRICING_AND_LOCAL_GPU_BREAKEVEN.md",
-      "sha256": "593ce4b76b23494702247497ea9875e4c26c7dc0a6f0ed5ade51226c8256f4fb",
-      "bytes": 3624
+      "sha256": "ecca1142769a71ff23bf205188fc8c72fee559a1347a4f6ebccb63db0cd18aaf",
+      "bytes": 3635
     }
   }
 }
