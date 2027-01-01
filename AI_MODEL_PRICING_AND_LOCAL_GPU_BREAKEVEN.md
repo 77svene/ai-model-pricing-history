@@ -1,11 +1,11 @@
 # Live AI Model Pricing, Context-Window & Capability-Matched Local GPU TCO Index
 
-> Generated `2027-01-01T17:03:09.214463Z` from `https://openrouter.ai/api/v1/models` (`490` production models across `67` providers).
+> Generated `2027-01-01T19:03:11.347074Z` from `https://openrouter.ai/api/v1/models` (`490` production models across `67` providers).
 > **Methodology & Honesty Disclosure:** Local RTX 5070 (12 GB VRAM) total operating cost (TCO) is compared **ONLY against comparable <=14B open-weight models** that fit in 12 GB VRAM—never against 70B+ or frontier proprietary cloud models. TCO (`~$0.2246 USD / 1M` blended 3:1 tokens) accounts for separate input prefill (~1,800 tok/s) vs output decode (~96 tok/s, concurrency=1), 36-month hardware depreciation (`$999` GPU+host allocation at 15% duty cycle), and marginal Hydro-Quebec electricity (`$0.0090 / 1M`). **All comparisons are theoretical planning estimates—NOT realized operational savings (`realized_operational_savings_usd = $0.00`).**
 
 ## Key Cross-Market Indicators
 - **Total Models Normalized:** `490` (`201` open-weight, `18` free-tier)
-- **Comparable 12 GB VRAM Open-Weight Paid Models:** `31` (median cloud blended 3:1 price: `$0.11 / 1M`)
+- **Comparable 12 GB VRAM Open-Weight Paid Models:** `31` (median cloud blended 3:1 price: `$0.12 / 1M`)
 - **Estimated Local RTX 5070 Full TCO (15% duty, single-stream):** `$0.2246 / 1M` (`$0.009` electricity + `$0.2156` hardware amortization)
 - **Theoretical TCO Verdict on Comparable <=14B Tier:** Local TCO beats `7` cloud endpoints; cloud APIs remain cheaper at 15% duty cycle on `24` endpoints (and offer elastic batch concurrency).
 
@@ -19,7 +19,7 @@
 | `qwen/qwen4-35b-a3b` | qwen | LARGE_OPEN_WEIGHT_EXCEEDS_12GB_VRAM | 1,048,576 | 0.0200 | 0.1500 | 0.0525 |
 | `qwen/qwen3.7-flash` | qwen | PROPRIETARY_CLOUD_ONLY | 1,000,000 | 0.0300 | 0.1300 | 0.0550 |
 | `tencent/hy4.1-flash` | tencent | LARGE_OPEN_WEIGHT_EXCEEDS_12GB_VRAM | 1,048,576 | 0.0350 | 0.1405 | 0.0614 |
-| `mistralai/mistral-5-nano` | mistralai | LOCAL_12GB_COMPARABLE_OPEN_WEIGHT | 1,048,576 | 0.0420 | 0.1200 | 0.0615 |
+| `deepseek/deepseek-v4.1-flash-1017:batch` | deepseek | LARGE_OPEN_WEIGHT_EXCEEDS_12GB_VRAM | 1,048,576 | 0.0350 | 0.1490 | 0.0635 |
 
 ## Capability-Matched <=14B Open-Weight Cloud API vs. Local RTX 5070 Full TCO (Theoretical Only)
 | Comparable <=14B Model | Cloud Blended $/1M | Est. Local TCO $/1M | Theoretical Spread $/1M | Cheaper at 15% Duty |

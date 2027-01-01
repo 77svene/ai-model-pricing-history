@@ -1,10 +1,10 @@
 {
   "manifest_schema": "portable-v2",
   "dataset_id": "ai_model_pricing_capability_history",
-  "version_seq": 39,
-  "created_at_utc": "2027-01-01T17:03:09.214463Z",
+  "version_seq": 41,
+  "created_at_utc": "2027-01-01T19:03:11.347074Z",
   "source_url": "https://openrouter.ai/api/v1/models",
-  "source_fingerprint": "eb9fd8558ffda50001f85f4a3aa3f345eff05cf16e67e18d2696b78f02e68bf5",
+  "source_fingerprint": "f402dff4d89347164414d6e5d9904392506d541fff4cdbd666891524ab273f91",
   "licenses": {
     "openrouter_models_catalog": "OpenRouter Public Models API metadata (https://openrouter.ai/api/v1/models)",
     "derived_dataset": "CC-BY-4.0",
@@ -23,7 +23,7 @@
     "comparable_12gb_cheaper_cloud_api_at_15pct_duty": 24,
     "local_rtx5070_full_tco_usd_per_1m_at_15pct_duty": 0.2246,
     "local_rtx5070_marginal_elec_usd_per_1m": 0.009,
-    "median_comparable_12gb_cloud_blended_usd_per_1m": 0.11,
+    "median_comparable_12gb_cloud_blended_usd_per_1m": 0.12,
     "median_open_weight_blended_usd_per_1m": 0.355,
     "median_proprietary_blended_usd_per_1m": 2.4,
     "theoretical_estimate_not_realized_savings": true,
@@ -34,28 +34,28 @@
   "artifacts": {
     "models_pricing_latest_parquet": {
       "path": "data/models_pricing_latest.parquet",
-      "sha256": "68e0f59b795eec57e02357e69bbea65b1de0900f92ebcdc18bccd52c93a46161",
-      "bytes": 24714
+      "sha256": "835cc5a0afd5a46f35692943b9d2bf9dc722ac02d8236522acd6b54997ec9cc7",
+      "bytes": 24728
     },
     "models_price_deltas_parquet": {
       "path": "data/models_price_deltas.parquet",
-      "sha256": "c740bd51ff5e1b548ad443e2d7d03aed2fd0a473f7a294432d6e997e20dd1e28",
-      "bytes": 1611
+      "sha256": "a20d2e527bb37645c4b3973576f359ad9593286ce86fba93e19bc2e611ca7ffc",
+      "bytes": 1599
     },
     "cloud_vs_local_breakeven_parquet": {
       "path": "data/cloud_vs_local_breakeven.parquet",
-      "sha256": "e5660140af1f5b5fd767556b053117f5c261c16f1ea13a87064c203dac55d54f",
-      "bytes": 6216
+      "sha256": "adb1a08934edc71491cc49af24f7fbb6a769357cc35d2ddf42c92cdd43dc7c00",
+      "bytes": 6210
     },
     "models_pricing_latest_json": {
       "path": "data/models_pricing_latest.json",
-      "sha256": "fe5da3e7ae017d5040caff80fce5cd34d61f32f81a252e3d7301d855b67f8c9a",
-      "bytes": 360779
+      "sha256": "fb3780bf5f42a44dc2510684522a3b2d0197f94a72b825656fdd5b319c388729",
+      "bytes": 360778
     },
     "summary_md": {
       "path": "AI_MODEL_PRICING_AND_LOCAL_GPU_BREAKEVEN.md",
-      "sha256": "e13b1073affc6651219412ecda3c9ead173278f7a205f700806fd3fe3e4cd8df",
-      "bytes": 3624
+      "sha256": "8425135b08d8cecf1c357039b15d7e40471d7ac12a7673896e9ad8e583da8ce0",
+      "bytes": 3640
     }
   }
 }
