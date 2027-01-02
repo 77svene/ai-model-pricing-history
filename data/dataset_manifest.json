@@ -1,10 +1,10 @@
 {
   "manifest_schema": "portable-v2",
   "dataset_id": "ai_model_pricing_capability_history",
-  "version_seq": 44,
-  "created_at_utc": "2027-01-01T22:03:53.356945Z",
+  "version_seq": 45,
+  "created_at_utc": "2027-01-02T00:03:27.501252Z",
   "source_url": "https://openrouter.ai/api/v1/models",
-  "source_fingerprint": "2fa9a8b85852d1427c5f7936daaa75fccaa1a99cb9bdcc57313f3389cd394c44",
+  "source_fingerprint": "7e29b575be9b86b25bd75e5d96955ddc583f636674e8c513af81b4cbbcf8261f",
   "licenses": {
     "openrouter_models_catalog": "OpenRouter Public Models API metadata (https://openrouter.ai/api/v1/models)",
     "derived_dataset": "CC-BY-4.0",
@@ -28,19 +28,19 @@
     "median_proprietary_blended_usd_per_1m": 2.4,
     "theoretical_estimate_not_realized_savings": true,
     "realized_operational_savings_usd": 0.0,
-    "delta_events_recorded": 2,
+    "delta_events_recorded": 1,
     "max_context_length": 4194304
   },
   "artifacts": {
     "models_pricing_latest_parquet": {
       "path": "data/models_pricing_latest.parquet",
-      "sha256": "eee1d6e340b792d6cbd8387580aab531caea00ec98ec9f6e2bfbb23f9c2cfd78",
-      "bytes": 24732
+      "sha256": "3007555769ceb401d152622b2369643b52776a179cf65d2ca5ae474ee9af5b51",
+      "bytes": 24741
     },
     "models_price_deltas_parquet": {
       "path": "data/models_price_deltas.parquet",
-      "sha256": "0d80f9856402196a85907312e1ca585f8d9f694be3e72b7848a93bd72803c805",
-      "bytes": 1574
+      "sha256": "07813b850d6f6aec26cb81a6f6b396a68d47981f9483eb2a9bc014b9d1c5f7f7",
+      "bytes": 1523
     },
     "cloud_vs_local_breakeven_parquet": {
       "path": "data/cloud_vs_local_breakeven.parquet",
@@ -49,12 +49,12 @@
     },
     "models_pricing_latest_json": {
       "path": "data/models_pricing_latest.json",
-      "sha256": "b7d2f03b8c00322749c59c64bb93a4251dea86954a91ed54b19d6bcf22610ea2",
-      "bytes": 360782
+      "sha256": "035cbfab21b3e178e8dc53d1aecfc6f77dfccc38f707920814625a5288853b59",
+      "bytes": 360788
     },
     "summary_md": {
       "path": "AI_MODEL_PRICING_AND_LOCAL_GPU_BREAKEVEN.md",
-      "sha256": "ceba083adc99993c724814c810f2be310a8a74d1ed0647cb552abc45b22a00ba",
+      "sha256": "daa88468c1cae82ff3afcc3ea1825e697066b4d7325fce432e227fad58db4e72",
       "bytes": 3640
     }
   }
