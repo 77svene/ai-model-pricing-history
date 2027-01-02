@@ -37,3 +37,11 @@ python3 -c "import hashlib,json,pathlib; m=json.load(open('data/dataset_manifest
 
 ## Companion Open-Source Tool
 - [llms-txt-geo-studio-action](https://github.com/77svene/llms-txt-geo-studio-action) — Zero-dependency GitHub Action & CLI for generating `llms.txt` / `llms-full.txt` and validating `llms.txt` + RFC 9116 `security.txt` with SARIF 2.1.0 CI output.
+
+## MCP Server & Programmatic x402 API Access
+
+Query live normalized pricing ( models) and local RTX 5070 break-even TCO directly from AI agents, Claude Desktop, or Cursor via the official MCP server:
+
+- **MCP Server Repository:** https://github.com/77svene/sentinel-mcp-server (, ,  included)
+- **Measured Latency:**  per normalized snapshot response.
+- **Payment Protocol:** Standard x402 v2 USDC micropayments with strict client-side spending caps and authenticated order recovery.
