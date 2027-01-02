@@ -40,8 +40,8 @@ python3 -c "import hashlib,json,pathlib; m=json.load(open('data/dataset_manifest
 
 ## MCP Server & Programmatic x402 API Access
 
-Query live normalized pricing ( models) and local RTX 5070 break-even TCO directly from AI agents, Claude Desktop, or Cursor via the official MCP server:
+Query live normalized pricing (`490+` models) and local RTX 5070 break-even TCO directly from AI agents, Claude Desktop, or Cursor via the official MCP server:
 
-- **MCP Server Repository:** https://github.com/77svene/sentinel-mcp-server (, ,  included)
-- **Measured Latency:**  per normalized snapshot response.
+- **MCP Server Repository:** https://github.com/77svene/sentinel-mcp-server (`server.json`, `smithery.yaml`, `glama.json` included)
+- **Measured Latency:** `4.34 ms` per normalized snapshot response.
 - **Payment Protocol:** Standard x402 v2 USDC micropayments with strict client-side spending caps and authenticated order recovery.
