@@ -1,0 +1,36 @@
+{
+  "report_id": "ai_inference_procurement",
+  "generated_at_utc": "2027-01-02T02:24:32.948004Z",
+  "source_url": "https://openrouter.ai/api/v1/models",
+  "source_fingerprint": "217097366b892eaf523685223cc93e2b3ac9b68b2ab7f9dfefd32486f2cae048",
+  "source_created_at_utc": "2027-01-02T02:02:41.097772Z",
+  "quality_metrics": {
+    "models_total": 490,
+    "distinct_providers": 67,
+    "free_tier_models": 18,
+    "open_weight_models": 201,
+    "paid_models_with_numeric_pricing": 463,
+    "comparable_12gb_vram_open_weight_models": 32,
+    "comparable_12gb_paid_models": 31,
+    "comparable_12gb_cheaper_local_full_tco_theoretical": 7,
+    "comparable_12gb_cheaper_cloud_api_at_15pct_duty": 24,
+    "local_rtx5070_full_tco_usd_per_1m_at_15pct_duty": 0.2246,
+    "local_rtx5070_marginal_elec_usd_per_1m": 0.009,
+    "median_comparable_12gb_cloud_blended_usd_per_1m": 0.12,
+    "median_open_weight_blended_usd_per_1m": 0.355,
+    "median_proprietary_blended_usd_per_1m": 2.4,
+    "theoretical_estimate_not_realized_savings": true,
+    "realized_operational_savings_usd": 0.0,
+    "delta_events_recorded": 1,
+    "max_context_length": 4194304
+  },
+  "host_hardware_telemetry": {
+    "gpu_model": "NVIDIA GeForce RTX 5070 (12 GB VRAM)",
+    "observed_idle_or_current_watts": 8.13,
+    "electricity_rate_cad_kwh": 0.10342
+  },
+  "methodology_and_uncertainty": {
+    "theoretical_estimate_not_realized_savings": true,
+    "notes": "Local 12 GB VRAM comparisons restrict to comparable open-weight models fitting in 12 GB VRAM. Full TCO includes hardware amortization at 15% duty cycle; real savings depend on actual sustained utilization, throughput, and task quality."
+  }
+}
